@@ -1,3 +1,24 @@
+Task Manager with User Accounts (MERN)
+
+🔗 **Live Demo:**  
+https://task-manager-frontend-ct7p.vercel.app/login
+
+### 📌 Description
+A secure **Task Management System** with user authentication, allowing users to manage personal tasks efficiently.
+
+### ✨ Key Features
+- User registration and login (JWT-based authentication)  
+- CRUD operations for tasks  
+- Protected routes and role-based access  
+- Persistent task storage  
+
+### 🛠 Tech Stack
+- React.js  
+- Node.js, Express.js  
+- MongoDB  
+- JWT Authentication  
+- Vercel & Render
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
